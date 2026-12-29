@@ -70,9 +70,9 @@ const translations = {
       googlePlay: 'Google Play',
       rating: '4.8/5 de +10k usuarios',
       alertTitle: 'Alerta activa',
-      alertDetail: 'Desvío en línea 115',
-      routeLabel: '102 R',
-      arrivalLabel: 'Llega en 2 min',
+      alertDetail: '11 desvíos activos',
+      routeLabel: '102/144 V',
+      arrivalLabel: 'Parada a 48 m',
       appAlt: 'Pantalla principal de la app',
       avatarAlt: 'Usuario de Subite',
     },
@@ -135,19 +135,19 @@ const translations = {
         'Desde la búsqueda de rutas hasta el seguimiento de paradas y mapas interactivos, Subite reúne herramientas pensadas para cada momento del viaje.',
       cards: [
         {
-          image: 'IMG_1158.jpeg',
-          title: 'Compara alternativas',
+          image: 'subite-llegar-parada.webp',
+          title: 'Llega a tu parada',
           description:
-            'Ves tiempos, combinaciones y costo total para elegir el viaje que más te conviene en ese momento.',
+            'Consulta la parada recomendada, el próximo arribo y el tiempo de caminata antes de salir.',
         },
         {
-          image: 'IMG_1159.jpeg',
+          image: 'subite-paradas-recorrido.webp',
           title: 'Sigue cada parada',
           description:
             'Consulta el recorrido completo de una línea y entiende rápidamente dónde bajarte o qué tramo te falta.',
         },
         {
-          image: 'IMG_1160.jpeg',
+          image: 'subite-mapa-recorrido.jpg',
           title: 'Ubícate en el mapa',
           description:
             'Explora recorridos, paradas cercanas y zonas clave de la ciudad desde una vista geográfica clara.',
@@ -172,7 +172,7 @@ const translations = {
           text: 'Instrucciones claras de dónde caminar y qué línea tomar.',
         },
       ],
-      imageAlt: 'Mejores opciones de ruta',
+      imageAlt: 'Navegación a pie hacia la parada recomendada',
     },
     dailyFlowSection: {
       title: 'Así acompaña Subite todo el recorrido',
@@ -399,9 +399,9 @@ const translations = {
       googlePlay: 'Google Play',
       rating: '4.8/5 from 10k+ users',
       alertTitle: 'Active alert',
-      alertDetail: 'Detour on route 115',
-      routeLabel: '102 R',
-      arrivalLabel: 'Arrives in 2 min',
+      alertDetail: '11 active detours',
+      routeLabel: '102/144 V',
+      arrivalLabel: 'Stop 48 m away',
       appAlt: 'Main app screen',
       avatarAlt: 'Subite user',
     },
@@ -464,19 +464,19 @@ const translations = {
         'From route search to stop tracking and interactive maps, Subite brings together tools designed for every moment of the trip.',
       cards: [
         {
-          image: 'IMG_1158.jpeg',
-          title: 'Compare alternatives',
+          image: 'subite-llegar-parada.webp',
+          title: 'Get to your stop',
           description:
-            'See travel times, transfers and total cost so you can choose the option that works best right now.',
+            'Check the recommended stop, the next arrival and walking time before you leave.',
         },
         {
-          image: 'IMG_1159.jpeg',
+          image: 'subite-paradas-recorrido.webp',
           title: 'Follow every stop',
           description:
             'Check the full route of a line and quickly understand where to get off or how far you still have to go.',
         },
         {
-          image: 'IMG_1160.jpeg',
+          image: 'subite-mapa-recorrido.jpg',
           title: 'Locate yourself on the map',
           description:
             'Explore routes, nearby stops and key city areas through a clear geographic view.',
@@ -501,7 +501,7 @@ const translations = {
           text: 'Clear instructions on where to walk and which line to take.',
         },
       ],
-      imageAlt: 'Best route options',
+      imageAlt: 'Walking directions to the recommended stop',
     },
     dailyFlowSection: {
       title: 'How Subite supports the whole journey',
@@ -947,7 +947,7 @@ export default function LandingPage() {
 
           <div className="relative mx-auto w-full max-w-[320px]">
             <div className="relative rounded-[2.5rem] border-[8px] border-gray-900 bg-gray-900 shadow-2xl overflow-hidden aspect-[1/2.16]">
-              <img src="IMG_1156.jpeg" alt={t.hero.appAlt} className="w-full h-full object-cover" />
+              <img src="subite-inicio.webp" alt={t.hero.appAlt} className="w-full h-full object-cover" />
             </div>
 
             <div
@@ -1033,8 +1033,8 @@ export default function LandingPage() {
         <div className="grid lg:grid-cols-3 gap-8 mt-14">
           {t.experience.cards.map((card) => (
             <article key={card.title} className="bg-white rounded-[2rem] p-5 border border-gray-100 shadow-sm">
-              <div className="rounded-[1.75rem] overflow-hidden border border-gray-100 bg-gray-100">
-                <img src={card.image} alt={card.title} className="w-full h-[480px] object-cover object-top" />
+              <div className="rounded-[1.75rem] overflow-hidden border border-gray-100 bg-gray-100 max-w-[280px] mx-auto">
+                <img src={card.image} alt={card.title} className="block w-full aspect-[1/2.16] object-contain" />
               </div>
               <h3 className="text-2xl font-bold text-gray-900 mt-6">{card.title}</h3>
               <p className="text-gray-600 mt-3 leading-relaxed">{card.description}</p>
@@ -1047,7 +1047,7 @@ export default function LandingPage() {
         <div className="lg:w-1/2 relative flex justify-center">
           <div className="absolute top-0 right-10 w-64 h-64 bg-emerald-100 rounded-full mix-blend-multiply filter blur-2xl opacity-70"></div>
           <div className="relative rounded-[2rem] border-4 border-gray-200 shadow-xl overflow-hidden w-full max-w-[280px]">
-            <img src="IMG_1158.jpeg" alt={t.howItWorks.imageAlt} className="w-full" />
+            <img src="subite-llegar-parada.webp" alt={t.howItWorks.imageAlt} className="w-full" />
           </div>
         </div>
         <div className="lg:w-1/2 space-y-6">
