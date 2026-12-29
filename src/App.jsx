@@ -251,12 +251,13 @@ const translations = {
             'Controla notificaciones, preferencias y soporte desde una interfaz clara pensada para el uso diario.',
         },
         {
-          title: 'Todo bajo control',
+          title: 'Reporta un problema',
           description:
-            'Tu información frecuente, tus preferencias y la ayuda que necesitas están siempre disponibles desde un solo lugar.',
+            'Elige una categoría y describe una incidencia relacionada con colectivos, bicis públicas, paradas o conducción desde la app.',
         },
       ],
       imageAlt: 'Perfil y configuración de la app',
+      reportImageAlt: 'Pantalla de reportar problemas',
     },
     services: {
       title: 'Más que solo colectivos',
@@ -274,7 +275,7 @@ const translations = {
           iconClass: 'text-blue-500',
         },
         {
-          image: 'IMG_1162.jpeg',
+          image: 'subite-bicicletas.jpg',
           imageAlt: 'Mi Bici Tu Bici',
           icon: Bike,
           title: 'Bicicletas públicas',
@@ -598,12 +599,13 @@ const translations = {
             'Manage notifications, preferences and support from a clean interface designed for everyday use.',
         },
         {
-          title: 'Everything under control',
+          title: 'Report a problem',
           description:
-            'Your frequent info, preferences and help options stay available from one single place.',
+            'Choose a category and describe an issue related to buses, public bikes, stops or driving from the app.',
         },
       ],
       imageAlt: 'App profile and settings',
+      reportImageAlt: 'Report a problem screen',
     },
     services: {
       title: 'More than just buses',
@@ -621,7 +623,7 @@ const translations = {
           iconClass: 'text-blue-500',
         },
         {
-          image: 'IMG_1162.jpeg',
+          image: 'subite-bicicletas.jpg',
           imageAlt: 'Public bike system',
           icon: Bike,
           title: 'Public bikes',
@@ -1155,16 +1157,19 @@ export default function LandingPage() {
         <div className="lg:w-1/2 relative flex justify-center">
           <div className="absolute bottom-0 left-10 w-64 h-64 bg-amber-100 rounded-full mix-blend-multiply filter blur-2xl opacity-70"></div>
           <div className="relative rounded-[2rem] border-4 border-gray-200 shadow-xl overflow-hidden w-full max-w-[280px]">
-            <img src="IMG_1163.jpeg" alt={t.alerts.imageAlt} className="w-full" />
+            <img src="subite-desvios.webp" alt={t.alerts.imageAlt} className="w-full" />
           </div>
         </div>
       </section>
 
       <section className="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16">
-        <div className="lg:w-1/2 relative flex justify-center">
+        <div className="w-full lg:w-1/2 relative flex flex-col sm:flex-row items-center justify-center gap-5">
           <div className="absolute inset-x-10 bottom-10 h-52 bg-blue-100 rounded-full blur-3xl opacity-80"></div>
-          <div className="relative rounded-[2rem] border-4 border-gray-200 shadow-xl overflow-hidden w-full max-w-[280px] bg-white">
-            <img src="IMG_1164.jpeg" alt={t.profile.imageAlt} className="w-full" />
+          <div className="relative rounded-[2rem] border-4 border-gray-200 shadow-xl overflow-hidden w-full sm:w-1/2 max-w-[260px] bg-white">
+            <img src="subite-perfil.webp" alt={t.profile.imageAlt} className="w-full" />
+          </div>
+          <div className="relative rounded-[2rem] border-4 border-gray-200 shadow-xl overflow-hidden w-full sm:w-1/2 max-w-[260px] bg-white">
+            <img src="subite-reportar-problema.webp" alt={t.profile.reportImageAlt} className="w-full" />
           </div>
         </div>
         <div className="lg:w-1/2">
