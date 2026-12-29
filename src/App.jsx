@@ -135,10 +135,28 @@ const translations = {
         'Desde la búsqueda de rutas hasta el seguimiento de paradas y mapas interactivos, Subite reúne herramientas pensadas para cada momento del viaje.',
       cards: [
         {
+          image: 'subite-buscar-destino.webp',
+          title: 'Encuentra tu destino',
+          description:
+            'Busca direcciones y lugares de interés de Rosario para planificar tu próximo viaje.',
+        },
+        {
+          image: 'subite-mejores-opciones.webp',
+          title: 'Compara alternativas',
+          description:
+            'Compara tiempos de viaje, caminatas, costos y las paradas donde subir y bajar.',
+        },
+        {
           image: 'subite-llegar-parada.webp',
           title: 'Llega a tu parada',
           description:
             'Consulta la parada recomendada, el próximo arribo y el tiempo de caminata antes de salir.',
+        },
+        {
+          image: 'subite-lineas-rosario.webp',
+          title: 'Explora las líneas',
+          description:
+            'Encuentra las líneas de colectivo por número o nombre y accede al detalle del recorrido.',
         },
         {
           image: 'subite-paradas-recorrido.webp',
@@ -172,7 +190,7 @@ const translations = {
           text: 'Instrucciones claras de dónde caminar y qué línea tomar.',
         },
       ],
-      imageAlt: 'Navegación a pie hacia la parada recomendada',
+      imageAlt: 'Mejores opciones de viaje',
     },
     dailyFlowSection: {
       title: 'Así acompaña Subite todo el recorrido',
@@ -246,7 +264,7 @@ const translations = {
         'Integramos distintas soluciones de movilidad para que no tengas que saltar entre aplicaciones.',
       items: [
         {
-          image: 'IMG_1161.jpeg',
+          image: 'subite-puntos-sube.jpg',
           imageAlt: 'Puntos SUBE',
           icon: CreditCard,
           title: 'Puntos de recarga SUBE',
@@ -464,10 +482,28 @@ const translations = {
         'From route search to stop tracking and interactive maps, Subite brings together tools designed for every moment of the trip.',
       cards: [
         {
+          image: 'subite-buscar-destino.webp',
+          title: 'Find your destination',
+          description:
+            'Search for addresses and points of interest in Rosario to plan your next trip.',
+        },
+        {
+          image: 'subite-mejores-opciones.webp',
+          title: 'Compare alternatives',
+          description:
+            'Compare travel times, walking distances, costs and boarding and drop-off stops.',
+        },
+        {
           image: 'subite-llegar-parada.webp',
           title: 'Get to your stop',
           description:
             'Check the recommended stop, the next arrival and walking time before you leave.',
+        },
+        {
+          image: 'subite-lineas-rosario.webp',
+          title: 'Explore bus lines',
+          description:
+            'Find bus lines by number or name and open the details of each route.',
         },
         {
           image: 'subite-paradas-recorrido.webp',
@@ -501,7 +537,7 @@ const translations = {
           text: 'Clear instructions on where to walk and which line to take.',
         },
       ],
-      imageAlt: 'Walking directions to the recommended stop',
+      imageAlt: 'Best travel options',
     },
     dailyFlowSection: {
       title: 'How Subite supports the whole journey',
@@ -575,7 +611,7 @@ const translations = {
         'We integrate complementary mobility services so you do not need to jump between separate apps.',
       items: [
         {
-          image: 'IMG_1161.jpeg',
+          image: 'subite-puntos-sube.jpg',
           imageAlt: 'Transit card top-up points',
           icon: CreditCard,
           title: 'Transit card top-up points',
@@ -1047,7 +1083,7 @@ export default function LandingPage() {
         <div className="lg:w-1/2 relative flex justify-center">
           <div className="absolute top-0 right-10 w-64 h-64 bg-emerald-100 rounded-full mix-blend-multiply filter blur-2xl opacity-70"></div>
           <div className="relative rounded-[2rem] border-4 border-gray-200 shadow-xl overflow-hidden w-full max-w-[280px]">
-            <img src="subite-llegar-parada.webp" alt={t.howItWorks.imageAlt} className="w-full" />
+            <img src="subite-mejores-opciones.webp" alt={t.howItWorks.imageAlt} className="w-full" />
           </div>
         </div>
         <div className="lg:w-1/2 space-y-6">
